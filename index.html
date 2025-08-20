@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Bulb Toggler</h3>
+
+  <img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif" style="width:100px">
+  <br><br>
+  <button onclick="toggleBulb()">Toggle Bulb</button>
+
+  <script>
+    function toggleBulb() {
+      let bulb = document.getElementById("bulb");
+      if (bulb.src.includes("bulboff")) {
+        bulb.src = "https://www.w3schools.com/js/pic_bulbon.gif";
+      } else {
+        bulb.src = "https://www.w3schools.com/js/pic_bulboff.gif";
+      }
+    }
+  </script>
+</body>
+</html>
